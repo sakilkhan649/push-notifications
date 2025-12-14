@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383387396570",
+    "project_id": "fir-1-cfb1a",
+    "storage_bucket": "fir-1-cfb1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383387396570:android:896dbb4e39c60fc59cb8e3",
+        "android_client_info": {
+          "package_name": "com.sparktech.firebase1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOH0Fl_wwlw2QCqwXQshjU61hkH6hmnz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
